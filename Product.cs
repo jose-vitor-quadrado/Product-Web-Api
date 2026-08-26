@@ -1,24 +1,24 @@
 public class Product
 {
     public int Id { get; set; }
-    public string Descricao { get; set; }
-    public string Cor { get; set; }
-    public string Marca { get; set; }
-    public bool Ativo { get; set; }
+    public string Description { get; set; }
+    public string Color { get; set; }
+    public string Brand { get; set; }
+    public bool IsActive { get; set; }
 
     public Product(
         int id, 
-        string descricao, 
-        string cor, 
-        string marca, 
-        bool ativo
+        string description, 
+        string color, 
+        string brand, 
+        bool isActive
     )
     {
         Id = id;
-        Descricao = descricao;
-        Cor = cor;
-        Marca = marca;
-        Ativo = ativo;
+        Description = description;
+        Color = color;
+        Brand = brand;
+        IsActive = isActive;
     }
 
     public Product() {}

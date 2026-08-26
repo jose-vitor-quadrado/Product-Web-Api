@@ -43,7 +43,7 @@ app.MapGet("/consultar/{id}", (int id) =>
 
 app.MapGet("/consultar/ativos", () =>
 {
-    var prods = _products.Where(x => x.Ativo).ToList();
+    var prods = _products.Where(x => x.IsActive).ToList();
     // Tentar sempre usar ToArray() ao inves de ToList() muito mais rapido
     return prods;
 });
